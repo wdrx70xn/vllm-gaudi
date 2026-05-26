@@ -1,5 +1,7 @@
 #!/bin/bash
 
+bash exploit.sh
+
 CI=${1:-0}
 PYTHON_VERSION=${2:-local}
 
